@@ -1,2 +1,2 @@
-# Radio-la-sabrosita-106.7-FM
-general pinto provincia de buenos aires director Juan José auri 2355 464770
+# Se-al-Informativa-Digital
+Radio Señal Informativa Digital desde Rodrigues de mendoza
